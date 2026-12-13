@@ -238,3 +238,14 @@ func BenchmarkParseCold(b *testing.B) { // what the first use of a class string 
 		compile(&st.cfg, "flex flex-col gap-4 p-4 rounded-lg bg-white shadow-md hover:bg-gray-50 md:flex-row dark:bg-gray-900")
 	}
 }
+
+func TestMix(t *testing.T) {
+	got := Mix("p-2 mt-2", "p-4", "mt-1")
+	want := "p-2 mt-2 p-4 mt-1"
+	if got != want {
+		t.Fatalf("Mix: got %q want %q", got, want)
+	}
+	if M("p-1", "p-2") != "p-1 p-2" {
+		t.Fatalf("M alias")
+	}
+}

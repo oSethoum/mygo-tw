@@ -35,6 +35,7 @@ tw.Apply(ui.Button("Save"), "px-4 py-2 rounded-md bg-accent text-accent-text")
 | `tw.Apply` | Apply classes to an existing element (buttons/inputs/text etc.). |
 | `tw.Compile` | Compile once and reuse (`Attr()`, `Element(...)`, `Apply(...)`). |
 | `tw.Check` | Return unsupported/invalid tokens for a class string (for tests/debugging). |
+| `tw.Mix` / `tw.M` | Join class strings into one string (handy for reuse/autocomplete). |
 | `tw.Configure` | Replace global config (clears caches). |
 | `RegisterColor/Font/FontFile/FontSize/Radius/Shadow/Space/Screen/Class` | Extend global config (clears caches). |
 
